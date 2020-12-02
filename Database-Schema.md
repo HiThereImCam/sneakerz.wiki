@@ -22,6 +22,7 @@ ___
 | Column          | Data Type |  Details                   |
 |-----------------|-----------|----------------------------|
 | id              | integer   | not null, primary key      |
+| name            | string    | not null, indexed, unique  |
 | brand           | string    | not null, indexed, unique  |
 | description     | body      | not null                   |
 | release_date    | date      | not null                   |
@@ -37,6 +38,7 @@ ___
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
 
++ index on `name`, `unique: true`
 + index on `brand`, `unique: true`
 + index on `sku`, `unique: true`
 
