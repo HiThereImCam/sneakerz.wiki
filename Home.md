@@ -4,4 +4,4 @@
 
        * [Database Schema](https://github.com/HiThereImCam/sneakerz/wiki/Database-Schema)
 
-       *[Sample State Shape](https://github.com/HiThereImCam/sneakerz/wiki/Sample-State-Shape)
+       * [Sample State Shape](https://github.com/HiThereImCam/sneakerz/wiki/Sample-State-Shape)
