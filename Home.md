@@ -1,3 +1,7 @@
+Hello, welcome to the Sneakerz app. 
+
+This is a clone of the Goat app. 
+
 ## Sneakerz Design Documents
 
 * [MVP List](https://github.com/HiThereImCam/sneakerz/wiki/MVP-List)
