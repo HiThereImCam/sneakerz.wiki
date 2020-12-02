@@ -12,9 +12,9 @@ ___
 | created_at       | datetime  | not null                   |
 | updated_at       | datetime  | not null                   |
 
-+ index on username, unique: true
-+ index on email, unique: true
-+ index on session_token, unique: true
++ index on `username`, `unique: true`
++ index on `email`, `unique: true`
++ index on `session_token`, `unique: true`
 
 ## shoes
 
@@ -37,8 +37,8 @@ ___
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
 
-+ index on brand, unique: true
-+ index on sku, unique: true
++ index on `brand`, `unique: true`
++ index on `sku`, `unique: true`
 
 ## cart
 
@@ -51,5 +51,5 @@ ___
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
 
-+ user_id references users
-+ list_id references product list 
++ `user_id` references `users`
++ `list_id` references `product list`
