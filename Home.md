@@ -10,3 +10,7 @@ This is a clone of the Goat app.
 
 * [Sample State Shape](https://github.com/HiThereImCam/sneakerz/wiki/Sample-State-Shape)
 
+* [Frontend Routes] (https://github.com/HiThereImCam/sneakerz/wiki/Frontend-Routes)
+
+* [Backend Routes] (https://github.com/HiThereImCam/sneakerz/wiki/Backend-Routes)
+
