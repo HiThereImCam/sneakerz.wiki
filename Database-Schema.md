@@ -42,6 +42,25 @@ ___
 + index on `brand`, `unique: true`
 + index on `sku`, `unique: true`
 
+## brand
+
+| Column      | Data Type  | Details                         |
+|-------------|------------|---------------------------------|
+| id          | integer    | not null, p(k)                  |
+| brand_name  | integer    | not null, f(k), unique, indexed |
+| created_at  | integer    | not null                        |
+| updated_at  | integer    | not null                        |
+
+## stock
+
+| Column      | Data Type  | Details                |
+|-------------|------------|------------------------|
+| id          | integer    | not null, p(k)         |
+| shoes_id    | integer    | not null, f(k), unique |
+| quantity    | integer    | not null               |
+| created_at  | datetime   | not null               |
+| updated_at  | datetime   | not null               |
+
 ## cart_items
 
 | Column      | Data Type  | Details                 |
