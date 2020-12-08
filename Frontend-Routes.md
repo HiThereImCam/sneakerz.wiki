@@ -4,6 +4,7 @@
 * `Root`
   * `App`
      * `NavBar`
+     * `SideBar`
      * `MainComponent`
      * `Footer`
 
