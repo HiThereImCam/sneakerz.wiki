@@ -30,7 +30,7 @@ ___
 | `release_date`  | date      | not null                   |
 | `sku`           | string    | not null, indexed, unique  |
 | `upper_material`| string    | not null, indexed          |
-| `main_color     | string    | not null, indexed          |
+| `main_color`    | string    | not null, indexed          |
 | `colorway`      | string    | not null                   |
 | `designer`      | string    | not null, indexed          |
 | `silhouette`    | string    | not null, indexed          |
