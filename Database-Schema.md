@@ -16,7 +16,9 @@ ___
 + index on `email`, `unique: true`
 + index on `session_token`, `unique: true`
 
-## shoes
+## `shoes`
+
+___
 
 
 | Column          | Data Type |  Details                   |
@@ -44,6 +46,9 @@ ___
 
 ## `brand`
 
+___
+
+
 | Column      | Data Type  | Details                         |
 |-------------|------------|---------------------------------|
 | `id`        | integer    | not null, p(k)                  |
@@ -52,6 +57,9 @@ ___
 | `updated_at`| integer    | not null                        |
 
 ## `stock`
+
+___
+
 
 | Column      | Data Type  | Details                |
 |-------------|------------|------------------------|
@@ -62,6 +70,9 @@ ___
 | `updated_at`| datetime   | not null               |
 
 ## `cart_items`
+
+___
+
 
 | Column      | Data Type  | Details                 |
 |-------------|------------|-------------------------|
@@ -74,6 +85,8 @@ ___
 | `updated_at`| datetime   | not null                |
 
 ## `cart`
+
+___
 
 
 | Column          | Data Type  | Details                         |
