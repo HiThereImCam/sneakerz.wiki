@@ -25,6 +25,11 @@ Sneakerz, a Goat App clone, is an e-commerce website that allows users to buy au
 * Logged in users can demo this to simulate buying a product
 * Show total cost of purchase 
 * Allows the user to continue to shop
+* **CRUD CYCLE**
+    * Logged in users will be able to create their own cart
+    * Logged in users will be able to read what's currently in their cart
+    * Logged in users will be able to update their cart 
+    * Logged in users will be able to delete items and/or the whole cart  
 
 ### 6. BONUS - Recommended Section
 
