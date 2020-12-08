@@ -42,16 +42,28 @@ ___
 + index on `brand`, `unique: true`
 + index on `sku`, `unique: true`
 
+## cart_items
+
+| Column      | Data Type  | Details                 |
+|-------------|------------|-------------------------|
+| id          | integer    | not null, p(k)          |
+| cart_id     | integer    | not null, f(k), indexed |
+| shoes_id    | integer    | not null, f(k), indexed |
+| quantity    | integer    | not null                |
+| list_price  | integer    | not null                |
+| created_at  | datetime   | not null                |
+| updated_at  | datetime   | not null                |
+
 ## cart
 
 
-| Column      | Data Type |  Details                      |
-|-------------|-----------|-------------------------------|
-| id          | integer   | not null, primary key         |
-| user_id     | integer   | not null, foreign key, unique |
-| list_id     | integer   | not null, foreign key, unique |
-| created_at  | datetime  | not null                      |
-| updated_at  | datetime  | not null                      |
+| Column        | Data Type  | Details                |
+|---------------|------------|------------------------|
+| id            | integer    | not null, p(k)         |
+| user_id       | integer    | not null, f(k), unique |
+| cart_items_id | integer    | not null, p(k), unique |
+| created_at    | datetime   | not null               |
+| updated_at    | datetime   | not null               |
 
 + `user_id` references `users`
-+ `list_id` references `product list`
++ `cart_items_id` references `cart_items`
